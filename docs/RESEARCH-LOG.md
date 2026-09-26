@@ -7,6 +7,12 @@ Format: `### <date>, <title>` followed by Decision / Finding / Rationale.
 
 ---
 
+### 2026-09-25, Status: extensive benchmark in progress
+Status: the large-scale benchmark is now running. Most model completions have already been
+generated; the current focus is scoring those completions. In parallel we are adding benchmark
+results for additional frontier models: GPT-5.6-Sol, GPT-5.6-Luna, GPT-6-Sol, GPT-6-Luna, and
+Claude 5.5.
+
 ### 2026-08-25, Candidate model capability gate
 Gated a set of candidate 20-35B models (12 HumanEval + 12 GSM8K, transcript, threshold 40%):
 - Qwen3 27B: HumanEval 12/12, GSM8K 12/12, overall 100%, PASS (strongest of the set).
@@ -440,4 +446,3 @@ a compression or summarization system.
 Rationale: the defensible contribution is structured, provenance-aware state transfer, not
 smaller tokens. Operating principle: preserve everything, propagate selectively, retrieve
 precisely.
-
